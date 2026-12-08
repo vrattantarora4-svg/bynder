@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bynder",
+  "version": "1.0.0",
+  "description": "Bynder is a digital asset management (DAM) platform for storing, organizing and sharing brand content. Use Bynder in Microsoft 365 Copilot to search assets by keyword, tag, metaproperty option and filters such as type and orientation, browse tags, metaproperties and their options, and get temporary download links for assets. Responses may include AI-generated content; verify important information. To sign up, visit https://www.bynder.com.",
+  "author": {
+    "name": "Bynder"
+  },
+  "extensions": {
+    "com.microsoft.copilot": {
+      "displayName": "Bynder",
+      "shortDescription": "Search Bynder DAM assets by keyword, tag and metaproperty; get download links.",
+      "developer": {
+        "name": "Microsoft Corporation",
+        "websiteUrl": "https://www.microsoft.com/",
+        "privacyUrl": "https://www.microsoft.com/privacy/privacystatement",
+        "termsOfUseUrl": "https://www.microsoft.com/legal/terms-of-use"
+      },
+      "icons": {
+        "color": "./com.microsoft.copilot/color.png"
+      }
+    }
+  }
+}
